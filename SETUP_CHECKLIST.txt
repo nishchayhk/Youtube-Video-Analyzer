@@ -1,0 +1,10 @@
+[ ] Install Node.js 20+
+[ ] Create YouTube Data API v3 key
+[ ] Create Gemini API key in Google AI Studio
+[ ] Copy backend/.env.example to backend/.env
+[ ] Add both keys to backend/.env
+[ ] Run start-backend.bat
+[ ] Confirm http://localhost:8787/health returns "ok": true
+[ ] Load the extension folder at chrome://extensions
+[ ] Test backend from extension settings
+[ ] Refresh YouTube and click AI Quality

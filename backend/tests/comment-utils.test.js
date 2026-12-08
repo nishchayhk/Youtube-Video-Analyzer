@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import{normalizeComment,isLowValueOrSpam,selectCommentsForAI}from"../src/comment-utils.js";
+test("keeps multilingual text",()=>assert.equal(normalizeComment("  ತುಂಬಾ  ಉಪಯುಕ್ತವಾಗಿದೆ! "),"ತುಂಬಾ ಉಪಯುಕ್ತವಾಗಿದೆ!"));
+test("filters spam",()=>{assert.equal(isLowValueOrSpam("Nice!"),true);assert.equal(isLowValueOrSpam("Subscribe to my channel http://example.com"),true);assert.equal(isLowValueOrSpam("The explanation at 12:40 fixed my closure confusion."),false);});
+test("deduplicates",()=>{const x=selectCommentsForAI([{id:"1",text:"Nice",likeCount:100},{id:"2",text:"The step-by-step explanation was clear and the example worked.",likeCount:2},{id:"3",text:"The step-by-step explanation was clear and the example worked.",likeCount:0},{id:"4",text:"The library version shown is outdated and the command fails now.",likeCount:10}],10);assert.equal(x.length,2);});
