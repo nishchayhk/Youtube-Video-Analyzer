@@ -4,6 +4,7 @@ Complete Chrome extension + secure Node.js backend using Gemini multimodal AI an
 
 ## What it analyzes
 
+
 - Spoken explanation and audio quality
 - Sampled visuals, slides, code readability, framing, and editing
 - Topic relevance, completeness, usefulness, freshness, and beginner friendliness
